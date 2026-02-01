@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Основная кнопка с заливкой -->
+    <style name="Widget.TraWel.Button" parent="Widget.Material3.Button">
+        <!-- Размеры и отступы -->
+        <item name="android:minHeight">56dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+
+        <!-- Скругление -->
+        <item name="cornerRadius">28dp</item>
+
+        <!-- Цвета -->
+        <item name="backgroundTint">@color/primary_color</item>
+        <item name="rippleColor">@color/primary_light</item>
+
+        <!-- Текст -->
+        <item name="android:textAppearance">@style/TextAppearance.TraWel.Button</item>
+        <item name="android:textAllCaps">true</item>
+
+        <!-- Иконки -->
+        <item name="iconTint">@android:color/white</item>
+        <item name="iconSize">24dp</item>
+        <item name="iconPadding">8dp</item>
+        <item name="iconGravity">textStart</item>
+    </style>
+
+    <!-- Стиль текста кнопки -->
+    <style name="TextAppearance.TraWel.Button" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+    <!-- Дополнительные варианты кнопок -->
+
+    <!-- Вторичная кнопка -->
+    <style name="Widget.TraWel.Button.Secondary" parent="Widget.TraWel.Button">
+        <item name="backgroundTint">@color/secondary_color</item>
+        <item name="rippleColor">@color/primary_light</item>
+    </style>
+
+    <!-- Кнопка ошибки -->
+    <style name="Widget.TraWel.Button.Error" parent="Widget.TraWel.Button">
+        <item name="backgroundTint">@color/error_red</item>
+        <item name="rippleColor">@color/error_red</item>
+    </style>
+
+    <!-- Неактивная кнопка -->
+    <style name="Widget.TraWel.Button.Disabled" parent="Widget.TraWel.Button">
+        <item name="backgroundTint">@color/gray_light</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="iconTint">@color/text_secondary</item>
+    </style>
+    <!-- Основной стиль для TextInputLayout -->
+    <style name="Widget.TraWel.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/primary_color</item>
+        <item name="boxStrokeErrorColor">@color/error_red</item>
+        <item name="hintTextColor">@color/text_secondary</item>
+        <item name="boxStrokeWidth">1.5dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxBackgroundColor">@android:color/transparent</item>
+        <item name="hintTextAppearance">@style/TextAppearance.TraWel.Hint</item>
+        <item name="errorTextAppearance">@style/TextAppearance.TraWel.Error</item>
+        <item name="helperTextTextAppearance">@style/TextAppearance.TraWel.Caption</item>
+        <item name="endIconTint">@color/primary_color</item>
+        <item name="startIconTint">@color/primary_color</item>
+        <item name="errorIconTint">@color/error_red</item>
+    </style>
+
+    <!-- Устаревший стиль (для совместимости) -->
+    <style name="Widget.TextInputLayout" parent="Widget.TraWel.TextInputLayout" />
+
+    <!-- ========== Button Стили ========== -->
+
+    <!-- Основная кнопка (заливка) -->
+    <style name="Widget.TraWetl.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">28dp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.TraWel.Button</item>
+        <item name="iconTint">@android:color/white</item>
+        <item name="iconPadding">8dp</item>
+        <item name="iconSize">24dp</item>
+        <item name="iconGravity">textStart</item>
+        <item name="rippleColor">@color/primary_light</item>
+        <item name="backgroundTint">@color/primary_color</item>
+    </style>
+
+    <!-- Контурная кнопка -->
+    <style name="Widget.TraWel.Button.Outline" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">28dp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.TraWel.Button.Outline</item>
+        <item name="strokeColor">@color/primary_color</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="iconTint">@color/primary_color</item>
+        <item name="iconPadding">8dp</item>
+        <item name="iconSize">24dp</item>
+        <item name="iconGravity">textStart</item>
+        <item name="rippleColor">@color/primary_light</item>
+        <item name="backgroundTint">@android:color/transparent</item>
+    </style>
+
+    <!-- Вторичная кнопка с заливкой -->
+    <style name="Widget.TraWel.Button.Filled.Secondary" parent="Widget.Material3.Button">
+        <item name="cornerRadius">28dp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.TraWel.Button</item>
+        <item name="iconTint">@android:color/white</item>
+        <item name="backgroundTint">@color/secondary_color</item>
+        <item name="rippleColor">@color/primary_light</item>
+    </style>
+
+    <!-- ========== Текстовые стили ========== -->
+
+
+    <!-- Стиль текста контурной кнопки -->
+    <style name="TextAppearance.TraWel.Button.Outline" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textColor">@color/primary_color</item>
+        <item name="fontFamily">@sans-serif-medium</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+    <!-- Стиль подсказки TextInputLayout -->
+    <style name="TextAppearance.TraWel.Hint" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="fontFamily">@sans-serif-medium</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+
+    <!-- Стиль ошибки -->
+    <style name="TextAppearance.TraWel.Error" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">@color/error_red</item>
+        <item name="fontFamily">@sans-serif-medium</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- Стиль caption (подсказки) -->
+    <style name="TextAppearance.TraWel.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="fontFamily">@sans-serif-medium</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- Стиль текста внутри EditText -->
+    <style name="TextAppearance.TraWel.EditText" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="fontFamily">@sans-serif-medium</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+</resources>
